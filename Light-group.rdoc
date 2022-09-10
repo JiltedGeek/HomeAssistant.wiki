@@ -1,3 +1,5 @@
 Lights need to be grouped in Configuration.yaml
 
 ![image](https://user-images.githubusercontent.com/36587955/189476547-edb121f3-46db-4b84-bfe4-549d753b4f50.png)
+
+
