@@ -1,6 +1,7 @@
 Lights need to be grouped in Configuration.yaml
 
 # Lights
+
 light:
   - platform: group
     name: bedroom
