@@ -14,5 +14,6 @@ The DHT22 and DHT11 require external pull up resistors on the data line. To do t
 
 Manually specify the DHT model, can be one of AUTO_DETECT, DHT11, DHT22, DHT22_TYPE2, AM2302, RHT03, SI7021 and helps with some connection issues. Defaults to AUTO_DETECT. Auto detection doesn’t work for the SI7021 chip.
 
-https://imgur.com/xOKAVN0
+![image](https://user-images.githubusercontent.com/36587955/189476000-f1f22a6d-67e9-4d91-bedf-ae8a34114fad.png)
+
 
