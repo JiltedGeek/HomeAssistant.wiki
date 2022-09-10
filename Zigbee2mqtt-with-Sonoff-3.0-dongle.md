@@ -8,11 +8,9 @@ Install two add-ons:
 
 Configure Zigbee2MQTT as follows:
 
-![image](https://user-images.githubusercontent.com/36587955/189398682-fb161b56-1619-400d-857e-d0407bd9eaf3.png)
+![image](https://user-images.githubusercontent.com/36587955/189476233-aacb983e-2d17-473f-8d39-d6888a0d34a2.png)
 
 You can copy the serial port address via: **Settings -> System -> Hardware** and then the three dots top rigth corner and choose **All hardware**
 
-![image](https://user-images.githubusercontent.com/36587955/189399177-7d28387d-e4ae-4cba-8283-9df6226e4174.png)
-
-
+![image](https://user-images.githubusercontent.com/36587955/189476256-e6cc5e5b-eab3-444c-b661-3f409c7a8f87.png)
 
