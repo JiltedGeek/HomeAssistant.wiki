@@ -6,10 +6,15 @@ Scripts: action_triggerdevice_targetdevice
 
 Device types:
 Switch_
+
 Powerplug_
+
 Light_
+
 Lightzone_
+
 Tempsensor_
+
 Doorsensor_
 Windowsensor_
 Watersensor_
