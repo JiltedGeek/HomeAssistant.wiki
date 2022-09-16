@@ -10,6 +10,7 @@ Switch_
 * Powerplug_
 * Light_
 * Lightzone_
+* Button_
 * Tempsensor_
 * Doorsensor_
 * Windowsensor_
