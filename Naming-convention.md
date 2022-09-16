@@ -1,7 +1,7 @@
 
-Devices: devicetype_location/user_idnumber
+Devices: **devicetype_location/user_idnumber**
 
-Scripts: action_triggerdevice_targetdevice
+Scripts: **action_triggerdevice_targetdevice**
 
 
 Device types:
