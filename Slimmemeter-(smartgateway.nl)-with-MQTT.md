@@ -5,8 +5,8 @@ De gateway met scherm dient eerst gereset te worden naar fabrieksinstellingen om
 
 Je kunt de MQTT gegevens vervolgens invullen in de portal
 
-MQTT Server IP: 192.168.1.201
-MQTT Server Port: 1883
+* MQTT Server IP: 192.168.1.201
+* MQTT Server Port: 1883
 
 
 
