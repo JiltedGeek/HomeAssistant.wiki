@@ -18,5 +18,5 @@ alarm_control_panel:
 
 This can be selected in the dashboard panel: Alarm panel
 
-I remarked out the part for the pin code, because I don't use a pincode panel, just arm and disarm via my phone.
+I remarked out the part for the pin code, because I don't use a pincode panel, just arm and disarm via my phone. Also the delays I do not use, because I'm out of the house when I arm the alarm. So no need for a delay before everything is armed and triggers.
 
