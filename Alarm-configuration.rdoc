@@ -4,7 +4,7 @@ Create an entry in configuration.yaml
 alarm_control_panel:
   - platform: manual
     name: Home Alarm
-    #code: 1234
+    #code: !secret alarm_pin
     #code_arm_required: false
     arming_time: 0 # time after activating alarm before sensors trigger
     delay_time: 0 # time before alarm is triggered after sensors are triggered
