@@ -1,0 +1,22 @@
+Create an entry in configuration.yaml
+
+# Alarm panel
+alarm_control_panel:
+  - platform: manual
+    name: Home Alarm
+    #code: 1234
+    #code_arm_required: false
+    arming_time: 0 # time after activating alarm before sensors trigger
+    delay_time: 0 # time before alarm is triggered after sensors are triggered
+    trigger_time: 120 # duration of the alarm when it goes off
+    disarm_after_trigger: false
+    disarmed:  
+      trigger_time: 0
+    armed_home:
+      arming_time: 0
+      delay_time: 0
+
+This can be selected in the dashboard panel: Alarm panel
+
+I remarked out the part for the pin code, because I don't use a pincode panel, just arm and disarm via my phone.
+
